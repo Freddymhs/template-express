@@ -1,0 +1,52 @@
+# Compiled output
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.test
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Test
+coverage/
+
+# Prisma
+prisma/migrations/
+
+# GraphQL codegen
+src/generated/
+
+# Temp
+.temp/
+.tmp/
+
+# TypeScript
+*.tsbuildinfo
+
+# pnpm
+.pnpm-store/
+
+# Claude
+.claude/settings.local.json
+
+# Serena
+.serena/

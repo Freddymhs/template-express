@@ -1,0 +1,36 @@
+type Example {
+  id: ID!
+  name: String!
+  description: String
+  active: Boolean!
+  createdAt: DateTime!
+  updatedAt: DateTime!
+}
+
+input CreateExampleInput {
+  name: String!
+  description: String
+  active: Boolean
+}
+
+input UpdateExampleInput {
+  name: String
+  description: String
+  active: Boolean
+}
+
+type ExampleList {
+  data: [Example!]!
+  total: Int!
+}
+
+extend type Query {
+  examples(offset: Int, limit: Int): ExampleList!
+  example(id: ID!): Example!
+}
+
+extend type Mutation {
+  createExample(input: CreateExampleInput!): Example!
+  updateExample(id: ID!, input: UpdateExampleInput!): Example!
+  deleteExample(id: ID!): Boolean!
+}
